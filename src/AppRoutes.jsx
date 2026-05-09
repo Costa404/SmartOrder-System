@@ -1,91 +1,49 @@
 import { Routes, Route, Navigate } from "react-router-dom";
-import { useAuth } from "./context/AuthContext";
-
-// Importação das Páginas e Layout
 import MainLayout from "./layouts/MainLayout";
-import Login from "./components/Login";
+import Login from "./pages/Auth/Login";
 import Dashboard from "./pages/Dashboard";
-import Gestor from "./pages/Admin/Gestor";
-
 import Menu from "./pages/Cliente/Menu";
-
 import Fallback from "./components/Fallback";
 import ClientePedido from "./pages/Cliente/ClientePedido";
 import Cozinha from "./pages/Chef/Cozinha";
-
-/**
- * Componente intermédio para proteger as rotas.
- * Verifica se existe utilizador e se ele tem o cargo (role) adequado.
- */
-const RotaProtegida = ({ children, rolesPermitidos }) => {
-  const { user } = useAuth();
-
-  // Se não estiver autenticado, recambiado para o login
-  if (!user) {
-    return <Navigate to="/login" replace />;
-  }
-
-  // Se a rota exigir um cargo específico e o utilizador não o tiver, volta ao dashboard
-  if (rolesPermitidos && !rolesPermitidos.includes(user.role)) {
-    return <Navigate to="/dashboard" replace />;
-  }
-
-  // Se passar nas verificações, renderiza a página normalmente
-  return children;
-};
+import Registo from "./pages/Auth/Registo";
+import GerirEmenta from "./pages/Admin/GerirEmenta";
+import AuthGuard from "./pages/Auth/AuthGuard";
+import SemAutorizacao from "./components/SemAutorizacao";
 
 const AppRoutes = () => {
   return (
     <Routes>
-      {/* Rota Pública (Livre de acesso) */}
+      {/* --- ROTAS PÚBLICAS --- */}
       <Route path="/login" element={<Login />} />
+      <Route path="/registo" element={<Registo />} />
 
-      {/* Rotas Privadas (Exigem Autenticação e usam o MainLayout) */}
-      <Route
-        path="/"
-        element={
-          <RotaProtegida>
-            <MainLayout />
-          </RotaProtegida>
-        }
-      >
-        {/* Redireciona a entrada na raiz direto para o dashboard */}
-        <Route index element={<Navigate to="/dashboard" replace />} />
+      {/* --- GRUPO PRIVADO GERAL */}
+      <Route element={<AuthGuard />}>
+        <Route path="/" element={<MainLayout />}>
+          <Route index element={<Navigate to="/dashboard" replace />} />
+          <Route path="dashboard" element={<Dashboard />} />
+          <Route path="sem-autorizacao" element={<SemAutorizacao />} />
 
-        {/* Dashboard geral, disponível para todos os utilizadores autenticados */}
-        <Route path="dashboard" element={<Dashboard />} />
+          {/* --- SUB-GRUPO: APENAS ADMIN  --- */}
+          <Route element={<AuthGuard rolesPermitidos={["admin"]} />}>
+            <Route path="gerir-ementa" element={<GerirEmenta />} />
+          </Route>
 
-        {/* --- ROTAS RESTRITAS POR CARGO --- */}
+          {/* --- SUB-GRUPO: CHEF OU ADMIN  --- */}
+          <Route element={<AuthGuard rolesPermitidos={["chef", "admin"]} />}>
+            <Route path="cozinha" element={<Cozinha />} />
+          </Route>
 
-        <Route
-          path="gestor"
-          element={
-            <RotaProtegida rolesPermitidos={["gestor"]}>
-              <Gestor />
-            </RotaProtegida>
-          }
-        />
-
-        <Route
-          path="cozinha"
-          element={
-            <RotaProtegida rolesPermitidos={["cozinha", "gestor"]}>
-              <Cozinha />
-            </RotaProtegida>
-          }
-        />
-
-        <Route
-          path="menu"
-          element={
-            <RotaProtegida rolesPermitidos={["consumidor", "gestor"]}>
-              <Menu />
-            </RotaProtegida>
-          }
-        />
-        <Route path="/meus-pedidos" element={<ClientePedido />} />
+          {/* --- SUB-GRUPO: CLIENTE OU ADMIN  --- */}
+          <Route element={<AuthGuard rolesPermitidos={["cliente", "admin"]} />}>
+            <Route path="menu" element={<Menu />} />
+            <Route path="cliente-pedido" element={<ClientePedido />} />
+          </Route>
+        </Route>
       </Route>
 
+      {/* ROTA PARA CAMINHOS INEXISTENTES */}
       <Route path="*" element={<Fallback />} />
     </Routes>
   );

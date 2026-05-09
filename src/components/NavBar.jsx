@@ -12,14 +12,8 @@ const Navbar = () => {
   };
 
   return (
-    // A border-b fica aqui para ocupar 100% da largura do ecrã
     <nav className="sticky top-0 z-50 bg-[#FDFBF7]/90 backdrop-blur-md border-b border-neutral-200/60">
-      {/* 
-         Removi o px-6 daqui. 
-         Agora o conteúdo da Navbar começa exatamente no mesmo pixel que o conteúdo do Dashboard.
-      */}
       <div className="max-w-6xl mx-auto h-24 flex justify-between items-center">
-        {/* Logótipo */}
         <div className="flex items-center gap-4">
           <div className="w-1.5 h-1.5 bg-neutral-900 rounded-full" />
           <span className="font-light uppercase tracking-[0.3em] text-sm text-neutral-900">
@@ -33,8 +27,8 @@ const Navbar = () => {
             Dashboard
           </GlassBtn>
 
-          {user?.role === "gestor" && (
-            <GlassBtn to="/gestor" variant="ghost">
+          {user?.role === "gerirEmenta" && (
+            <GlassBtn to="/gerirEmenta" variant="ghost">
               Gestão Ementa
             </GlassBtn>
           )}
@@ -44,7 +38,7 @@ const Navbar = () => {
             </GlassBtn>
           )}
 
-          {user?.role === "consumidor" && (
+          {user?.role === "cliente" && (
             <>
               <GlassBtn to="/menu" variant="ghost">
                 Fazer Pedido

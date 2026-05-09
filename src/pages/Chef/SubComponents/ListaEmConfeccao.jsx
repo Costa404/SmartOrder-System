@@ -13,7 +13,7 @@ const ListaEmConfeccao = ({ pedidos, onAtualizar }) => {
         <div key={pedido.id} className="bg-white border-2 p-8 flex flex-col">
           <CabecalhoPedido
             pedido={pedido}
-            badgeTexto="No Fogão"
+            badgeTexto="Em confeção"
             badgeCor="bg-neutral-900 text-white"
           />
 
@@ -23,6 +23,7 @@ const ListaEmConfeccao = ({ pedidos, onAtualizar }) => {
             onClick={() => onAtualizar(pedido.id, "pronto")}
             variant="dark"
             className="mt-auto w-full"
+            onceOnly
           >
             Marcar como Pronto
           </GlassBtn>

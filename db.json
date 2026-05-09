@@ -27,21 +27,21 @@
       "id": "1",
       "nome": "Ostras da Ria Formosa",
       "descricao": "Ostras frescas servidas com caviar de lima e espuma de água do mar.",
-      "preco": 24.5,
+      "preco": 24.58,
       "categoria": "entrada"
     },
     {
       "id": "2",
       "nome": "Carpaccio de Novilho",
       "descricao": "Corte fino de novilho curado com azeite de trufa branca e lascas de parmesão envelhecido.",
-      "preco": 18,
+      "preco": 18.05,
       "categoria": "entrada"
     },
     {
       "id": "3",
       "nome": "Bacalhau Confitado",
       "descricao": "Lombo de bacalhau confitado a 65 graus, puré de grão de bico e azeite de coentros.",
-      "preco": 32,
+      "preco": 32.02,
       "categoria": "prato_principal"
     },
     {
@@ -68,229 +68,6 @@
   ],
   "encomendas": [
     {
-      "id": "4TLZ-MunwuI",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T11:29:16.432Z",
-      "estado": "entregue"
-    },
-    {
-      "id": "X3toedYDrY8",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T11:34:16.911Z",
-      "estado": "entregue"
-    },
-    {
-      "id": "sl0Vsce8508",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 2
-        }
-      ],
-      "total": 49,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T11:46:22.317Z",
-      "estado": "entregue"
-    },
-    {
-      "id": "SMV9WClpnlU",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T11:48:39.045Z",
-      "estado": "entregue"
-    },
-    {
-      "id": "jx9z_rS9le8",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "4",
-          "nome": "Tornedó Rossini",
-          "quantidade": 1
-        }
-      ],
-      "total": 45,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T11:49:23.725Z",
-      "estado": "entregue"
-    },
-    {
-      "id": "wuyOb_l1J1E",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "4",
-          "nome": "Tornedó Rossini",
-          "quantidade": 1
-        }
-      ],
-      "total": 45,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T11:49:24.230Z",
-      "estado": "entregue"
-    },
-    {
-      "id": "Fwfw0d_XUfg",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "4",
-          "nome": "Tornedó Rossini",
-          "quantidade": 1
-        }
-      ],
-      "total": 45,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T11:49:24.774Z",
-      "estado": "entregue"
-    },
-    {
-      "id": "_ts-44F5hBs",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T13:23:45.558Z",
-      "estado": "entregue"
-    },
-    {
-      "id": "v84S8jbJk38",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "pronto",
-      "dataPedido": "2026-05-06T13:28:42.074Z"
-    },
-    {
-      "id": "nT_fnZFul3g",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "em_confeccao",
-      "dataPedido": "2026-05-06T13:50:27.289Z"
-    },
-    {
-      "id": "3utKfgqWz2g",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "em_confeccao",
-      "dataPedido": "2026-05-06T13:50:27.953Z"
-    },
-    {
-      "id": "oEahCJCoGD4",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "em_confeccao",
-      "dataPedido": "2026-05-06T13:50:28.512Z"
-    },
-    {
-      "id": "Nabqr5DdsHc",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        }
-      ],
-      "total": 24.5,
-      "status": "em_confeccao",
-      "dataPedido": "2026-05-06T13:50:28.361Z"
-    },
-    {
-      "id": "UAh4fhP6Y2Y",
-      "clienteId": "3",
-      "clienteNome": "Cliente VIP",
-      "items": [
-        {
-          "menuId": "1",
-          "nome": "Ostras da Ria Formosa",
-          "quantidade": 1
-        },
-        {
-          "menuId": "3",
-          "nome": "Bacalhau Confitado",
-          "quantidade": 1
-        }
-      ],
-      "total": 56.5,
-      "status": "em_confeccao",
-      "dataPedido": "2026-05-06T14:07:34.853Z"
-    },
-    {
       "id": "p6AOZ9Vdyco",
       "clienteId": "3",
       "clienteNome": "Cliente VIP",
@@ -302,8 +79,83 @@
         }
       ],
       "total": 24.5,
-      "status": "em_confeccao",
+      "status": "pronto",
       "dataPedido": "2026-05-06T14:08:50.693Z"
+    },
+    {
+      "clienteId": "3",
+      "clienteNome": "Cliente VIP",
+      "items": [
+        {
+          "menuId": "1",
+          "nome": "Ostras da Ria Formosa",
+          "quantidade": 2
+        }
+      ],
+      "total": 49,
+      "status": "pronto",
+      "dataPedido": "2026-05-09T10:57:05.196Z",
+      "id": "ui-KOyQrU5w"
+    },
+    {
+      "clienteId": "3",
+      "clienteNome": "Cliente VIP",
+      "items": [
+        {
+          "menuId": "2",
+          "nome": "Carpaccio de Novilho",
+          "quantidade": 1
+        }
+      ],
+      "total": 18,
+      "status": "pronto",
+      "dataPedido": "2026-05-09T15:16:28.660Z",
+      "id": "LFX7rl3E_PI"
+    },
+    {
+      "clienteId": "3",
+      "clienteNome": "Cliente VIP",
+      "items": [
+        {
+          "menuId": "5",
+          "nome": "Mil-folhas de Baunilha",
+          "quantidade": 1
+        }
+      ],
+      "total": 14,
+      "status": "pronto",
+      "dataPedido": "2026-05-09T15:18:13.596Z",
+      "id": "TTifYNE8czI"
+    },
+    {
+      "clienteId": "3",
+      "clienteNome": "Cliente VIP",
+      "items": [
+        {
+          "menuId": "1",
+          "nome": "Ostras da Ria Formosa",
+          "quantidade": 2
+        }
+      ],
+      "total": 49,
+      "status": "em_confecao",
+      "dataPedido": "2026-05-09T15:31:17.255Z",
+      "id": "nkp8iXaGSvE"
+    },
+    {
+      "clienteId": "3",
+      "clienteNome": "Cliente VIP",
+      "items": [
+        {
+          "menuId": "3",
+          "nome": "Bacalhau Confitado",
+          "quantidade": 1
+        }
+      ],
+      "total": 32,
+      "status": "pendente",
+      "dataPedido": "2026-05-09T21:06:29.106Z",
+      "id": "ybKIdG_h2uU"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -34,7 +34,7 @@ const ClienteDashboard = () => (
         quando pode levantar o prato.
       </p>
       <GlassBtn
-        to="/meus-pedidos"
+        to="/cliente-pedido"
         variant="outline"
         className="w-full !text-center flex justify-center !border-neutral-900 !text-neutral-900 hover:!bg-neutral-900 hover:!text-white transition-colors"
       >

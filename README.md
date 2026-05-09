@@ -1,16 +1,49 @@
-# React + Vite
+Aqui tens um README.md direto, focado no essencial para a entrega do projeto:
+🍽️ SmartOrder - Gestão de Restaurante
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação React para gestão de pedidos e ementa, com integração de API via JSON Server.
+🔑 Utilizadores de Teste
+Cargo Username Password
+Gestor (Admin) nuno.admin admin
+Cozinha (Chef) chef.silva cozinha
+Consumidor (Cliente) cliente.vip cliente
+🚀 Funcionalidades Principais
 
-Currently, two official plugins are available:
+    Autenticação: Proteção de rotas por cargos (Admin, Chef e Cliente).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+    Gestão de Ementa: CRUD completo (Criar, Ler, Editar e Apagar pratos).
 
-## React Compiler
+    Pedidos: Cliente realiza o pedido; Cozinha recebe e altera o estado em tempo real.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+    Layout: Master Layout com navegação protegida.
 
-## Expanding the ESLint configuration
+🛠️ Métodos API Implementados
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+    GET: Listagem de ementa e pedidos.
+
+    POST: Criação de pratos e novos pedidos.
+
+    PUT: Edição completa de pratos na ementa.
+
+    PATCH: Atualização de estado dos pedidos (Cozinha).
+
+    DELETE: Remoção de pratos da ementa.
+
+📦 Como Executar
+
+    Instalar dependências:
+
+
+    npm install
+
+    Iniciar a API (Porta 3000):
+
+
+    npx json-server --watch db.json --port 3000
+
+    Iniciar a App:
+
+
+    npm run dev
+
+Desenvolvido por: Nuno Costa | 2026

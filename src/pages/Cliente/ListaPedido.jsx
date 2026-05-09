@@ -17,16 +17,13 @@ const ListaPedidos = ({ pedidos, mensagemVazia }) => {
         if (estadoAtual === "pendente") {
           badgeStyle = "bg-amber-50 text-amber-700 border-amber-200";
           badgeText = "○ Na Fila";
-        } else if (estadoAtual === "em_confeccao") {
+        } else if (estadoAtual === "em_confecao") {
           badgeStyle =
             "bg-neutral-900 text-white border-neutral-900 animate-pulse";
           badgeText = "♨ Em Preparação";
         } else if (estadoAtual === "pronto") {
           badgeStyle = "bg-green-50 text-green-700 border-green-200";
           badgeText = "● Pronto";
-        } else if (estadoAtual === "entregue") {
-          badgeStyle = "bg-neutral-50 text-neutral-400 border-neutral-200";
-          badgeText = "✓ Finalizado";
         }
 
         return (

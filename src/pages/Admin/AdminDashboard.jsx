@@ -14,7 +14,7 @@ const AdminDashboard = () => (
         na API central.
       </p>
       <GlassBtn
-        to="/gestor"
+        to="/gerir-ementa"
         variant="outline"
         className="w-full !text-center flex justify-center !border-neutral-900 !text-neutral-900 hover:!bg-neutral-900 hover:!text-white transition-colors"
       >

@@ -20,9 +20,10 @@ const ListaPendentes = ({ pedidos, onAtualizar }) => {
           <ItensPedido items={pedido.items} />
 
           <GlassBtn
-            onClick={() => onAtualizar(pedido.id, "em_confeccao")}
+            onClick={() => onAtualizar(pedido.id, "em_confecao")}
             variant="outline"
             className="mt-auto w-full"
+            onceOnly
           >
             Iniciar Preparação
           </GlassBtn>

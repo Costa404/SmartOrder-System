@@ -1,15 +1,13 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { useAuth } from "../context/AuthContext";
-import api from "../services/api";
-import GlassBtn from "./GlassBtn";
+import { useAuth } from "../../context/AuthContext";
+import api from "../../services/api";
+import GlassBtn from "../../components/GlassBtn";
 
 const Login = () => {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [erro, setErro] = useState("");
-
-  // NOVO ESTADO: Para controlar o envio do formulário
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const { login } = useAuth();
@@ -17,10 +15,10 @@ const Login = () => {
 
   const handleLogin = async (e) => {
     e.preventDefault();
-    if (isSubmitting) return; // Proteção extra: ignora cliques se já estiver a processar
+    if (isSubmitting) return;
 
     setErro("");
-    setIsSubmitting(true); // Ativa o loading
+    setIsSubmitting(true);
 
     try {
       const response = await api.get(`/users?username=${username}`);
@@ -31,16 +29,16 @@ const Login = () => {
         navigate("/dashboard");
       } else {
         setErro("Credenciais inválidas. Tente novamente.");
-        setIsSubmitting(false); // Só desativa se falhar, para permitir nova tentativa
+        setIsSubmitting(false);
       }
     } catch (error) {
       setErro("Erro de ligação ao servidor. " + error.message);
-      setIsSubmitting(false); // Desativa em caso de erro de rede
+      setIsSubmitting(false);
     }
   };
 
   return (
-    <div className="min-h-screen bg-[#FDFBF7] flex items-center justify-center p-6 font-sans">
+    <div className="min-h-screen bg-[#FDFBF7] flex items-center justify-center p-6 font-sans animate-in fade-in duration-500">
       <div className="w-full max-w-md bg-white p-10 md:p-14 border border-neutral-200/80 shadow-2xl shadow-neutral-200/50">
         <div className="text-center mb-10">
           <div className="w-2 h-2 bg-neutral-900 rounded-full mx-auto mb-6" />
@@ -68,7 +66,7 @@ const Login = () => {
               value={username}
               onChange={(e) => setUsername(e.target.value)}
               required
-              disabled={isSubmitting} // Bloqueia o input enquanto carrega
+              disabled={isSubmitting}
               className="w-full bg-transparent border-b border-neutral-300 py-2 text-neutral-900 font-light focus:outline-none focus:border-neutral-900 transition-colors disabled:opacity-50"
             />
           </div>
@@ -82,7 +80,7 @@ const Login = () => {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
-              disabled={isSubmitting} // Bloqueia o input enquanto carrega
+              disabled={isSubmitting}
               className="w-full bg-transparent border-b border-neutral-300 py-2 text-neutral-900 font-light focus:outline-none focus:border-neutral-900 transition-colors disabled:opacity-50"
             />
           </div>
@@ -92,7 +90,7 @@ const Login = () => {
               type="submit"
               variant="dark"
               className="w-full flex justify-center items-center"
-              disabled={isSubmitting} // Desativa o botão
+              disabled={isSubmitting}
             >
               {isSubmitting ? (
                 <span className="flex items-center gap-3">
@@ -123,6 +121,16 @@ const Login = () => {
             </GlassBtn>
           </div>
         </form>
+
+        {/* BOTÃO PARA IR PARA O REGISTO */}
+        <div className="mt-8 text-center border-t border-neutral-100 pt-6">
+          <button
+            onClick={() => navigate("/registo")}
+            className="text-[10px] uppercase tracking-widest font-semibold text-neutral-400 hover:text-neutral-900 transition-colors"
+          >
+            Não tem conta? Registar agora
+          </button>
+        </div>
       </div>
     </div>
   );
