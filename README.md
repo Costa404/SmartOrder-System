@@ -1,16 +1,20 @@
 🍽️ SmartOrder - Gestão de Restaurante
 
 Aplicação React para gestão de pedidos e ementa, com integração de API via JSON Server.
-🔑 Utilizadores de Teste caso nao queira criar conta:
 
-Cargo Username Password
-Gestor (Admin) nuno.admin admin
-Cozinha (Chef) chef.silva cozinha
-Consumidor (Cliente) cliente.vip cliente
+🔑 Credenciais de Acesso
+
+    Admin: Utilizador nuno.admin | Password admin
+
+    Chef: Utilizador chef.costa | Password chef
+
+    Cliente: Utilizador cliente.vip | Password cliente
 
 🚀 Funcionalidades Principais
 
-    Autenticação: Proteção de rotas por cargos (Admin, Chef e Cliente).
+    Autenticação
+
+    Proteção de rotas por cargos (Admin, Chef e Cliente).
 
     Gestão de Ementa: CRUD completo (Criar, Ler, Editar e Apagar pratos).
 
