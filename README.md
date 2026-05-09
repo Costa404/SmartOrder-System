@@ -1,12 +1,13 @@
-Aqui tens um README.md direto, focado no essencial para a entrega do projeto:
 🍽️ SmartOrder - Gestão de Restaurante
 
 Aplicação React para gestão de pedidos e ementa, com integração de API via JSON Server.
-🔑 Utilizadores de Teste
+🔑 Utilizadores de Teste caso nao queira criar conta:
+
 Cargo Username Password
 Gestor (Admin) nuno.admin admin
 Cozinha (Chef) chef.silva cozinha
 Consumidor (Cliente) cliente.vip cliente
+
 🚀 Funcionalidades Principais
 
     Autenticação: Proteção de rotas por cargos (Admin, Chef e Cliente).
@@ -33,16 +34,13 @@ Consumidor (Cliente) cliente.vip cliente
 
     Instalar dependências:
 
-
     npm install
 
     Iniciar a API (Porta 3000):
 
-
     npx json-server --watch db.json --port 3000
 
     Iniciar a App:
-
 
     npm run dev
 
